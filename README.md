@@ -10,7 +10,8 @@ I am a Computer Science professional with an academic background in Computer Sci
 ## 🎓 Education
 
 - M.Tech in Data Sciences (2024–2026)
-- B.Tech in Computer Science and Engineering (2022)
+- B.Tech in Computer Science and Engineering (2019-2022)
+- Diploma in Computer Engineering (2016-2019)
 
 ## 💼 Areas of Interest
 
@@ -23,11 +24,11 @@ I am a Computer Science professional with an academic background in Computer Sci
 
 ## 🛠️ Technical Skills
 
-**Programming:** Python, Java
+**Programming:** Python, Java, C, C++
 
 **AI/ML:** Machine Learning, Deep Learning, PyTorch, Scikit-learn
 
-**Web Development:** React.js, Tailwind CSS
+**Web Development:** HTML,CSS, JavaScript, React.js, Tailwind CSS
 
 **Database:** MySQL, MongoDB
 
