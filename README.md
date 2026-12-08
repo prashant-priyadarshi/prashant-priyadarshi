@@ -1,16 +1,69 @@
-## Hi there 👋
 
-<!--
-**prashant-priyadarshi/prashant-priyadarshi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Prashant Priyadarshi 👋
 
-Here are some ideas to get you started:
+### Assistant Professor | AI & Machine Learning | Researcher | Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I am a Computer Science professional with an academic background in Computer Science and Data Sciences. I am interested in developing intelligent solutions using Artificial Intelligence, Machine Learning, Deep Learning, and Data Analytics.
+
+## 🎓 Education
+
+- M.Tech in Data Sciences (2024–2026)
+- B.Tech in Computer Science and Engineering (2022)
+
+## 💼 Areas of Interest
+
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Data Science & Analytics
+- Research and Development
+
+## 🛠️ Technical Skills
+
+**Programming:** Python, Java
+
+**AI/ML:** Machine Learning, Deep Learning, PyTorch, Scikit-learn
+
+**Web Development:** React.js, Tailwind CSS
+
+**Database:** MySQL, MongoDB
+
+**Tools:** Git, GitHub, VS Code, Jupyter Notebook
+
+## 🔬 Research Interests
+
+- CNN Architecture Optimization
+- Radiomics-Based Medical Image Analysis
+- Medical Image Classification
+- Attention Mechanisms in Deep Learning
+- AI-Based Healthcare Solutions
+
+## 🚀 Projects
+
+My repositories include projects related to:
+
+- Mental Health Prediction using Machine Learning
+- Radiomics-Based Lung Cancer CT Image Analysis
+- Bone Fracture Prediction using Deep Learning
+- Cervical Cancer Detection
+- Coal Quality Prediction
+- SmartMail – Personalized Email Automation
+
+## 👨‍🏫 Academic Interests
+
+- Data Structures and Algorithms
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Network Security
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/prashant-priyadarshi
+
+---
+
+⭐ Thanks for visiting my profile!
