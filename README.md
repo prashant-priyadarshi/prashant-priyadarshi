@@ -201,6 +201,7 @@ A Streamlit-based application designed to automate personalized email generation
 ## 🤝 Connect With Me
 
 - **GitHub:** [@prashant-priyadarshi](https://github.com/prashant-priyadarshi)
+- **LinkedIn:** [Prashant Priyadarshi](https://www.linkedin.com/in/prashant-priyadarshi-98a200194/)
 
 ---
 
