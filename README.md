@@ -1,13 +1,12 @@
-
 # Hi, I'm Prashant Priyadarshi 👋
 
-### Assistant Professor | AI & Machine Learning | Data Science | Deep Learning Researcher
+### Assistant Professor | Artificial Intelligence & Machine Learning | Deep Learning Researcher
 
-Welcome to my GitHub profile! I am a Computer Science and Engineering professional with a postgraduate background in Data Sciences. I am passionate about teaching, software development, Artificial Intelligence, Machine Learning, and research in Deep Learning.
+Welcome to my GitHub profile!
 
-Currently, I am working as an **Assistant Professor in the Department of Artificial Intelligence & Machine Learning at RVS College of Engineering and Technology, Jamshedpur, India.**
+I am a Computer Science and Engineering professional with a postgraduate degree in Data Sciences, currently working as an **Assistant Professor in the Department of Artificial Intelligence & Machine Learning at RVS College of Engineering and Technology, Jamshedpur, India.**
 
-I enjoy exploring new technologies, developing practical solutions, mentoring students, and contributing to academic research.
+My academic and research interests include Artificial Intelligence, Machine Learning, Deep Learning, Convolutional Neural Networks, and Medical Image Analysis. I enjoy teaching, developing practical applications, mentoring students, and exploring research opportunities in AI-driven technologies.
 
 ---
 
@@ -16,22 +15,20 @@ I enjoy exploring new technologies, developing practical solutions, mentoring st
 - 🎓 M.Tech in Data Sciences (2024–2026)
 - 🎓 B.Tech in Computer Science and Engineering (2019–2022)
 - 💼 Assistant Professor – Department of AI & ML
-- 📚 Teaching and exploring Data Structures, Artificial Intelligence, and Machine Learning.
-- 🔬 Research interests include Deep Learning, CNN Architecture Optimization, and Medical Image Analysis.
-- 📝 Published two research papers in the International Journal of Engineering Research & Technology (IJERT).
+- 🔬 Research interests: Deep Learning, CNN Architecture Optimization, and Medical Image Analysis.
+- 📝 Published two research papers in IJERT.
 - 🎤 Presented research work at ICIDTSM 2026, IIT Madras.
-- 🌱 Continuously learning and exploring emerging technologies.
-- 🎯 Aspiring researcher with an interest in pursuing a Ph.D. in AI and Machine Learning.
+- 🎯 Aspiring Ph.D. researcher in Artificial Intelligence and Machine Learning.
 
 ---
 
 ## 🎓 Education
 
-| Qualification | Institution | University | Duration |
+| Qualification | Institution | University / Board | Duration |
 |---|---|---|---|
-| M.Tech – Data Sciences | BIT Sindri, Dhanbad | Jharkhand University of Technology (JUT) | 2024–2026 |
-| B.Tech – Computer Science and Engineering | RTC Institute of Technology Anandi Ranchi | Jharkhand University of Technology (JUT)  | 2019–2022 |
-| Diploma – Computer Engineering | Government Polytechnic Kharsawan | State Board of Technical Education Jharkhand | 2016–2019 |
+| M.Tech – Data Sciences | BIT Sindri, Dhanbad | Jharkhand University of Technology | 2024–2026 |
+| B.Tech – Computer Science and Engineering | RTC Institute of Technology, Ranchi | Jharkhand University of Technology | 2019–2022 |
+| Diploma – Computer Engineering | Government Polytechnic, Kharsawan | State Board of Technical Education, Jharkhand | 2016–2019 |
 
 ---
 
@@ -42,17 +39,17 @@ I enjoy exploring new technologies, developing practical solutions, mentoring st
 
 Department of Artificial Intelligence & Machine Learning
 
-- Teaching Computer Science and Engineering subjects.
-- Teaching Data Structures and related concepts.
+- Teaching Data Structures and Computer Science subjects.
 - Preparing lecture materials, assignments, laboratory exercises, and assessments.
-- Guiding students in programming and technical projects.
+- Mentoring students in programming and technical projects.
+- Supporting academic and research activities.
 
 ### Associate Software Engineer (IT Support)
 **Nathcorp Pvt. Ltd.**
 
 Experience: 1.5 Years
 
-- Worked on software and IT support activities.
+- Worked on software development and IT support activities.
 - Contributed to chatbot development using OpenAI technology.
 - Worked on the NCAT project.
 - Gained practical experience in software troubleshooting and technical support.
@@ -61,40 +58,33 @@ Experience: 1.5 Years
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
-- Python
-- Java
-- C
-- C++
+**Programming Languages**
+- Python, Java, C, C++
 
-### Artificial Intelligence & Machine Learning
+**Artificial Intelligence & Machine Learning**
 - Machine Learning
 - Deep Learning
 - Convolutional Neural Networks (CNN)
+- PyTorch, TensorFlow
 - Scikit-learn
-- PyTorch
-- TensorFlow
 - OpenCV
-- Feature Extraction
-- Model Evaluation
+- Feature Extraction and Model Evaluation
 
-### Web Development
-- HTML
-- CSS
-- JavaScript
+**Web Development**
+- HTML, CSS, JavaScript
 - React.js
 - Tailwind CSS
 
-### Database Management
+**Database Management**
 - MySQL
 - MongoDB
 
-### Tools & Platforms
+**Tools & Platforms**
 - Git & GitHub
 - Jupyter Notebook
 - Visual Studio Code
-- MySQL Workbench
 - Microsoft Azure
+- MySQL Workbench
 
 ---
 
@@ -111,35 +101,43 @@ Experience: 1.5 Years
 
 ---
 
-## 🚀 Projects
+## 🚀 Selected Projects
 
 ### 1. Radiomics-Based Lung Cancer CT Image Analysis
-Research-oriented project focusing on the relationship between CNN feature extraction architectures and geometric radiomics features.
+
+Research project investigating relationships between deep CNN feature representations and geometric radiomics characteristics of lung tumours.
 
 **Technologies:** Python, PyTorch, CNN, Radiomics, Scikit-learn
 
+[View GitHub Repository](https://github.com/prashant-priyadarshi/radiomics-based-lung-cancer-analysis)
+
 ### 2. Mental Health Prediction Using Machine Learning
+
 A machine learning-based system for predicting mental health treatment-seeking behaviour using survey data.
 
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, Machine Learning
+**Technologies:** Python, Pandas, NumPy, Scikit-learn
 
 ### 3. Bone Fracture Prediction
-Deep learning-based project focused on bone fracture detection and classification from medical images.
+
+Deep learning project focused on bone fracture detection and classification from medical images.
 
 **Technologies:** Python, PyTorch, CNN, Deep Learning
 
 ### 4. Cervical Cancer Detection
-Machine learning and image analysis-based project using the SIPaKMeD Pap Smear dataset.
+
+Medical image analysis project using the SIPaKMeD Pap Smear dataset.
 
 **Technologies:** Python, Machine Learning, Image Processing
 
 ### 5. Coal Quality Prediction
-A predictive modelling project focused on analysing coal properties and estimating coal quality using machine learning techniques.
 
-**Technologies:** Python, Pandas, Scikit-learn, Machine Learning
+Predictive modelling project focused on analysing coal properties and estimating coal quality.
+
+**Technologies:** Python, Pandas, Scikit-learn
 
 ### 6. SmartMail – Personalized Email Automation
-A Streamlit-based application designed to automate personalized email generation using CV information and recipient details from Excel files.
+
+A Streamlit-based application for automating personalized email generation using CV information and recipient details from Excel files.
 
 **Technologies:** Python, Streamlit, Pandas, Excel, Email Automation
 
@@ -172,7 +170,7 @@ A Streamlit-based application designed to automate personalized email generation
 **A Novel Framework Towards Reshaping the CNN Topology for Radiomics-Based Lung Cancer CT Image Analysis**
 
 - Conference: ICIDTSM 2026
-- Institution: IIT Madras, Chennai
+- Venue: IIT Madras, Chennai, India
 - Paper ID: 2703
 - Presentation: Research paper presented at the conference.
 
@@ -181,7 +179,7 @@ A Streamlit-based application designed to automate personalized email generation
 ## 👨‍🏫 Academic & Teaching Interests
 
 - Data Structures and Algorithms
-- Programming with Python and Java
+- Python and Java Programming
 - Database Management Systems
 - Artificial Intelligence
 - Machine Learning
@@ -202,6 +200,8 @@ A Streamlit-based application designed to automate personalized email generation
 
 - **GitHub:** [@prashant-priyadarshi](https://github.com/prashant-priyadarshi)
 - **LinkedIn:** [Prashant Priyadarshi](https://www.linkedin.com/in/prashant-priyadarshi-98a200194/)
+- **ORCID:** [0009-0002-2476-5203](https://orcid.org/0009-0002-2476-5203)
+- **Email:** prashant6850@gmail.com
 
 ---
 
